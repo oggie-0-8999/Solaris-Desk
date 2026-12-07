@@ -1,0 +1,22 @@
+
+
+{
+"name": "IT HELP DESK",
+"short_name": "IT Help Desk",
+"start_url": "./index.html",
+"display": "standalone",
+"background_color": "#ffffff",
+"theme_color": "#0f172a",
+"icons": [
+{
+"src": "csr.png",
+"sizes": "192x192",
+"type": "image/png"
+},
+{
+"src": "icon.png",
+"sizes": "512x512",
+"type": "image/png"
+}
+]
+}
