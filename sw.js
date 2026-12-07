@@ -1,5 +1,5 @@
 const CACHE_NAME = "pwa-v1";
-const FILES_TO_CACHE = ["./", "./index.html", "./manifest.json", "./icon-512.png"];
+const FILES_TO_CACHE = ["./", "./index.html", "./manifest.json", "./icon.png"];
 
 // 1. Save files when installed
 self.addEventListener("install", (event) => {
